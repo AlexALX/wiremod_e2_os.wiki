@@ -1,0 +1,34 @@
+# Requirements
+- legal [Garry's Mod](http://store.steampowered.com/app/4000/?l=russian) Game copy.
+- [Wiremod](http://steamcommunity.com/sharedfiles/filedetails/?id=160250458) addon installed
+
+## Recommended
+- [Advdupe2](https://github.com/wiremod/advdupe2) addon installed for spawn ready pc
+- wire_expression2_unlimited 1 or wire_expression2_quotasoft 10000.
+
+# Installation
+
+## With advdupe2
+1. Copy files from advdupe2 folder to "Steam\steamapps\common\GarrysMod\garrysmod\data\advdupe2".
+2. Start the game.
+3. Get advanced duplicator 2 tools in hand.
+4. Open "alx_pc.txt" file and place it somewhere.
+5. Open "alx_hdd.txt" file and place it near PC.
+6. Get Wiremod tab - Tools - Wiring tool.
+7. Wire "HDD_IO" input on spawned HDD to HDD_IO output on HDD controller.
+8. You are ready to power PC.
+
+## Manual creation
+1. Copy folder alx_pc from expression2 to "Steam\steamapps\common\GarrysMod\garrysmod\data\expression2".
+2. Start the game.
+3. Get Wiremod tab - Chips, Gates - Expression 2 Tool in hands.
+4. Open folder "alx_pc" in e2 editor.
+5. Place e2 chip somewhere with BIOS_Chipset.txt file.
+6. Do same and spawn another chips with CPU.txt, GPU.txt, HDD_Controller.txt and HDD.txt.
+7. Get Memory - DHDD tool and spawn 1 or more HDD Banks near HDD chip.
+8. Spawn two wire buttons (power/reset).
+9. Spawn two wire indicators (Visuals->Indicators->Indicator).
+10. Connect everything between chips using Wiring tool, don't forget connect every chip to BIOS.
+11. If everything connected correct - you can boot PC now.
+
+Have fun. :)
