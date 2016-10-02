@@ -1,5 +1,3 @@
-# Information
-
 ## Limitations
 - 2 max hdd due to gui limitation
 - for correct saving HDD information you need save it in separated dupe
