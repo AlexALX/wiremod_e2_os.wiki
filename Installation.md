@@ -26,9 +26,11 @@
 5. Place e2 chip somewhere with BIOS_Chipset.txt file.
 6. Do same and spawn another chips with CPU.txt, GPU.txt, HDD_Controller.txt and HDD.txt.
 7. Get Memory - DHDD tool and spawn 1 or more HDD Banks near HDD chip.
-8. Spawn two wire buttons (power/reset).
-9. Spawn two wire indicators (Visuals->Indicators->Indicator).
-10. Connect everything between chips using Wiring tool, don't forget connect every chip to BIOS.
-11. If everything connected correct - you can boot PC now.
+8. Spawn one more DHDD for BIOS ROM.
+9. Spawn two wire buttons (power/reset).
+10. Spawn two wire indicators (Visuals->Indicators->Indicator).
+11. Spawn any prop as BIOS Speaker.
+12. Connect everything between chips using Wiring tool, don't forget connect every chip to BIOS.
+13. If everything connected correct - you can boot PC now.
 
 Have fun. :)
