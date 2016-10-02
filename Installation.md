@@ -28,9 +28,11 @@
 7. Get Memory - DHDD tool and spawn 1 or more HDD Banks near HDD chip.
 8. Spawn one more DHDD for BIOS ROM.
 9. Spawn two wire buttons (power/reset).
-10. Spawn two wire indicators (Visuals->Indicators->Indicator).
-11. Spawn any prop as BIOS Speaker.
-12. Connect everything between chips using Wiring tool, don't forget connect every chip to BIOS.
-13. If everything connected correct - you can boot PC now.
+10. Spawn EGP, Digital Screen.
+11. Spawn two wire indicators (Visuals->Indicators->Indicator).
+12. Spawn any prop as BIOS Speaker.
+13. Spawn Wire Gate "To Character" (connect NullByte on BIOS to Out on this gate).
+14. Connect everything between chips using Wiring tool, don't forget connect every chip to BIOS.
+15. If everything connected correct - you can boot PC now.
 
 Have fun. :)
