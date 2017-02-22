@@ -1,4 +1,4 @@
-## And small story of this project:
+## Story of this project:
 Everything started when i accidentally found CD Disk/Ray in wiremod tab, i suddenly decided try to make it work. First attempts was unsuccessful. After some time i also found an wire DHDD, and because i wanted to learn how real file systems works at low level and also learn about bit operations i started coding own file system. Because i have big experience in PHP i started coding it in PHP first, it has good debug features and easier to understand whats wrong, while e2 is much more complicated in this case.
 
 When i did few tests i realized that each cell is 32bit number what can hold up to 4 bytes data, and not 1 bit like wiremod tell us. It even can hold more in lua, but bit operations limited to 32 bits. After some time i got first working version of file system in php and started moving to e2. First e2 version was working only with wire unlimited, and had much of crashes due to e2 limitations. So everything must be recoded to make it e2-friendly. This took some time and i implemented own command queue interface (API) what make possible file system to work in e2.
