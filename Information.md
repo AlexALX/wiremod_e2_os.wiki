@@ -42,7 +42,7 @@
 - Fragmentation is supported.
 
 ## WCD File System
-- Cluster size: none (1 sector = 1 cluster)
+- Cluster size: 4 bytes (1 sector = 1 cluster)
 - Volume name: 16 chars
 - Max file size: 4GB (?)  
 - Max file name: 12 chars + 3 chars extension, long file names is not supported 
