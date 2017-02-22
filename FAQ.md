@@ -2,10 +2,10 @@ Q: How to open BMP file?<br>
 A: You need set file extension to "bmp" or it wont open file!
 
 Q: How to convert downloaded file?<br>
-A: You need place lua script in garrysmod/lua/autorun and after restart map type in console:<br>
+A: You need place [this lua script](https://github.com/AlexALX/wiremod_e2_os/blob/master/scripts/alxos_conv.lua) in garrysmod/lua/autorun and after restart map type in console:<br>
 lua_run alxos_convert("filename")<br>
 You must do this in server console or single player.<br>
-Alternative way is if you have web server is upload php script what come with addon and use it.<br>
+Alternative way is if you have web server is upload [this php script](https://github.com/AlexALX/wiremod_e2_os/blob/master/scripts/alxos_conv.php) and use it.<br>
 
 Q: I don't have fan sound like in video.<br>
 A: You need to have Counter-Strike Source content mounted in Garry's Mod.
