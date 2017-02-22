@@ -4,7 +4,20 @@
 
 ## Recommended
 - [Advdupe2](https://github.com/wiremod/advdupe2) addon installed for spawn ready pc
-- wire_expression2_unlimited 1 or wire_expression2_quotasoft 10000.
+
+## Minimum server e2 settings requirements
+- Tick quota at least 15000 or higher.
+- Soft quota 4000 or higher.
+
+## Recommended e2 settings
+- wire_expression2_unlimited 1
+
+### Or even better:
+- wire_expression2_quotatick 300000
+- wire_expression2_quotasoft 300000
+- wire_expression2_unlimited 0 (important! or this will not work)
+
+For work faster (warning: it can make lags for your!).
 
 # Installation
 
@@ -12,11 +25,12 @@
 1. Copy files from advdupe2 folder to "Steam\steamapps\common\GarrysMod\garrysmod\data\advdupe2".
 2. Start the game.
 3. Get advanced duplicator 2 tools in hand.
-4. Open "alx_pc.txt" file and place it somewhere.
+4. Open "alx_pc_v1_1.txt" file and place it somewhere.
 5. Open "alx_hdd.txt" file and place it near PC.
-6. Get Wiremod tab - Tools - Wiring tool.
-7. Wire "HDD_IO" input on spawned HDD to HDD_IO output on HDD controller.
-8. You are ready to power PC.
+6. Open "cd_drive.txt" file and place it somewhere.
+7. Get Wiremod tab - Tools - Wiring tool.
+8. Wire "HDD_1" input on HDD Controller to HDD output on spawned HDD/CD Drive device.
+9. You are ready to startup your PC.
 
 ## Manual creation
 1. Copy folder alx_pc from expression2 to "Steam\steamapps\common\GarrysMod\garrysmod\data\expression2".
@@ -27,7 +41,7 @@
 6. Do same and spawn another chips with CPU.txt, GPU.txt, HDD_Controller.txt and HDD.txt.
 7. Get Memory - DHDD tool and spawn 1 or more HDD Banks near HDD chip.
 8. Spawn one more DHDD for BIOS ROM.
-9. Spawn two wire buttons (power/reset).
+9. Spawn two wire buttons (power/reset) without TOGGLE checkbox.
 10. Spawn EGP, Digital Screen.
 11. Spawn two wire indicators (Visuals->Indicators->Indicator).
 12. Spawn any prop as BIOS Speaker.
