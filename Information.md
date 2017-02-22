@@ -1,5 +1,5 @@
 ## Limitations
-- 2 max hdd due to gui limitation
+- 4 max hdd supported
 - for correct saving HDD information you need save it in separated dupe
 - you can't save full hdd in one dupe more that one bank with advdupe1 or two banks with advdupe2
 - file system is very slow without "wire_epxression2_unlimited" or tick/soft quota tweaks
@@ -7,7 +7,6 @@
 ## Sidenotes
 - pc noise sound is from css, so without it you don't hear this sound
 - there is no scroll in directory listing
-- bmp reader always render image as square
 - there is no way to restore damaged system
 
 ## Known issues
@@ -22,7 +21,12 @@ Max bank size: 1MB
 Max bank count: 4 (can be extended)  
 
 ## HDD Controller
-Max connected HDDs: 2  
+Max connected HDDs: 4 
+
+## CD Drive
+Support from Mini-CD (14KB) to BDXL (1724KB) virtual wiremod discs.
+Support dial-side discs.
+Support book type changing.
 
 ## File System Table
 Max Partitions: 4  
@@ -34,7 +38,17 @@ Cluster size: 32 bytes - 256 KB
 Volume name: 16 chars  
 Max file size: 4GB (?)  
 Max file name: 12 chars + 3 chars extension, long file names is not supported  
-Support file creation/modify/access time as unix stamp.  
+Support file creation/modify/access time as unix stamp. 
+Fragmentation is supported.
+
+## WCD File System
+Cluster size: none (1 sector = 1 cluster)
+Volume name: 16 chars
+Max file size: 4GB (?)  
+Max file name: 12 chars + 3 chars extension, long file names is not supported 
+Support file creation/modify time as unix stamp.  
+Fragmentation is not supported.
+Write append is not supported.
 
 ## BIOS Error codes (beep)
 1 long - OK  
@@ -44,3 +58,4 @@ Support file creation/modify/access time as unix stamp.
 1 long 2 short - GPU EGP limits error  
 2 long - Keyboard error  
 1 very long - Null Byte error  
+2 short - bad sound card
