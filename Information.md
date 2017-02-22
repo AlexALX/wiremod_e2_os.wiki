@@ -12,6 +12,7 @@
 ## Known issues
 - sometimes e2 chips may crash due to tick quota or unknown function call
 - keyboard input have sometimes big delay in multiplayer or not work correct
+- **Wire EEPROM leads to data loss after respawn, its wiremod bug, don't use it for now**
 
 # Specifications
 
