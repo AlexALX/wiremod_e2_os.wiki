@@ -1,8 +1,6 @@
 # Requirements
 - legal [Garry's Mod](http://store.steampowered.com/app/4000/?l=russian) Game copy.
 - [Wiremod](http://steamcommunity.com/sharedfiles/filedetails/?id=160250458) addon installed
-
-## Recommended
 - [Advdupe2](http://steamcommunity.com/sharedfiles/filedetails/?id=773402917) addon installed for spawn ready pc
 
 ## Minimum server e2 settings requirements
