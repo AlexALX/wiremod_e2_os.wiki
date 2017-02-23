@@ -31,7 +31,7 @@ For work faster (warning: it can make lags for your!).
 7. Open "alx_hdd.txt" file and place it near PC.
 8. Open "cd_drive.txt" file and place it somewhere.
 9. Get Wiremod tab - Tools - Wiring tool.
-10. Wire "HDD_1" input on HDD Controller to HDD output on spawned HDD/CD Drive device.
+10. Wire "HDD_X" input on HDD Controller to HDD output on spawned HDD/CD Drive device.
 11. You are ready to startup your PC.
 
 ## Manual creation
