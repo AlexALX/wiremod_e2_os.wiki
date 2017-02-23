@@ -44,7 +44,7 @@ function alxos_testprog(FInfo:table) {
 9. Create text file with content "alxos_testprog", then upload it to some folder and name as testprog.e2e (extension is important!).
 10. If everything done correct - if you execute created file it will print "HELLO" into your chat/console.
 
-Now you have to use some build-in functions for manage what you want, you need to look inside other programs to understand how it works.
+Now you have to use some build-in functions for manage what you want, you need to look inside other programs to understand how it works. You can add own persist and inputs/outputs in your program and it will be added to gpu automatically. But please keep in mind - variable names/functions must have unique names to prevent share problems!
 
 Anyway small list of main functions/variables (for GPU):
 ```
