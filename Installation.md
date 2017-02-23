@@ -22,15 +22,17 @@ For work faster (warning: it can make lags for your!).
 # Installation
 
 ## With advdupe2
-1. Copy files from advdupe2 folder to "Steam\steamapps\common\GarrysMod\garrysmod\data\advdupe2".
-2. Start the game.
-3. Get advanced duplicator 2 tools in hand.
-4. Open "alx_pc_v1_1.txt" file and place it somewhere.
-5. Open "alx_hdd.txt" file and place it near PC.
-6. Open "cd_drive.txt" file and place it somewhere.
-7. Get Wiremod tab - Tools - Wiring tool.
-8. Wire "HDD_1" input on HDD Controller to HDD output on spawned HDD/CD Drive device.
-9. You are ready to startup your PC.
+1. Download repo as zip https://github.com/AlexALX/wiremod_e2_os/archive/master.zip
+2. Extract files somewhere.
+3. Copy files from advdupe2 folder to "Steam\steamapps\common\GarrysMod\garrysmod\data\advdupe2".
+4. Start the game.
+5. Get advanced duplicator 2 tools in hand.
+6. Open "alx_pc_v1_1.txt" file and place it somewhere.
+7. Open "alx_hdd.txt" file and place it near PC.
+8. Open "cd_drive.txt" file and place it somewhere.
+9. Get Wiremod tab - Tools - Wiring tool.
+10. Wire "HDD_1" input on HDD Controller to HDD output on spawned HDD/CD Drive device.
+11. You are ready to startup your PC.
 
 ## Manual creation
 1. Copy folder alx_pc from expression2 to "Steam\steamapps\common\GarrysMod\garrysmod\data\expression2".
