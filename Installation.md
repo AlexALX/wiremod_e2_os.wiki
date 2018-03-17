@@ -54,6 +54,7 @@ This is full setup in singleplayer or multiplayer with socket/plug limits 50+, i
 1. [ coming soon ]
 
 ## Manual creation
+**THIS INFORMATION IS OUTDATED**
 1. Copy folder alx_pc from expression2 to "Steam\steamapps\common\GarrysMod\garrysmod\data\expression2".
 2. Start the game.
 3. Get Wiremod tab - Chips, Gates - Expression 2 Tool in hands.
