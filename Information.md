@@ -1,3 +1,5 @@
+**THIS INFORMATION IS OUTDATED (for v1.1) AND WILL BE UPDATED BIT LATER**
+
 ## Limitations
 - 4 max hdd supported
 - for correct saving HDD information you need save it in separated dupe
