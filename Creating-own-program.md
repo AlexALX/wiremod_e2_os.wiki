@@ -1,3 +1,5 @@
+**THIS INFORMATION IS OUTDATED (for v1.1) AND WILL BE UPDATED BIT LATER**
+
 If you want create own program for this OS, then here instruction:
 
 For example you want to create some graphics program what will draw on EGP, then:
