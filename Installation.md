@@ -1,16 +1,19 @@
-**THIS INFORMATION IS OUTDATED (for v1.1) AND WILL BE UPDATED BIT LATER**
+**PAGE UNDER CONSTRUCTION, Information may be wrong**
 
 # Requirements
 - legal [Garry's Mod](http://store.steampowered.com/app/4000/) Game copy.
 - [Wiremod](http://steamcommunity.com/sharedfiles/filedetails/?id=160250458) addon installed
-- [Advdupe2](http://steamcommunity.com/sharedfiles/filedetails/?id=773402917) addon installed for spawn ready pc
+- [Advdupe2](http://steamcommunity.com/sharedfiles/filedetails/?id=773402917) addon installed for spawn parts
 
 ## Minimum server e2 settings requirements
-- Tick quota at least 15000 or higher.
-- Soft quota 4000 or higher.
+- Tick quota at least 20000 or higher.
+- Soft quota 5000 or higher.
+- Wire plug/socket limits at least 20 (minimum pc configuration in multiplayer)
 
 ## Recommended e2 settings
 - wire_expression2_unlimited 1
+- sbox_maxwire_dataplugs 50 or more in multiplayer
+- sbox_maxwire_datasockets 50 or more in multiplayer
 
 ### Or even better:
 - wire_expression2_quotatick 300000
@@ -22,17 +25,33 @@ For work faster (warning: it can make lags for your!).
 # Installation
 
 ## With advdupe2
+This is full setup in singleplayer or multiplayer with socket/plug limits 50+, if you playing multiplayer and have 20 plug/socket limit then use minimum pc configuration (see below).
 1. Download repo as zip https://github.com/AlexALX/wiremod_e2_os/archive/master.zip
-2. Extract files somewhere.
-3. Copy files from advdupe2 folder to "Steam\steamapps\common\GarrysMod\garrysmod\data\advdupe2".
-4. Start the game.
-5. Get advanced duplicator 2 tools in hand.
-6. Open "alx_pc_v1_1.txt" file and place it somewhere.
-7. Open "alx_hdd.txt" file and place it near PC.
-8. Open "cd_drive.txt" file and place it somewhere.
-9. Get Wiremod tab - Tools - Wiring tool.
-10. Wire "HDD_X" input on HDD Controller to HDD output on spawned HDD/CD Drive device.
-11. You are ready to startup your PC.
+1. Extract files somewhere.
+1. Copy folder "alx_pc" from advdupe2 folder to "Steam\steamapps\common\GarrysMod\garrysmod\data\advdupe2\".
+1. Start the game.
+1. Get advanced duplicator 2 tools in hand.
+1. Open "alx_pc" folder inside "-Advanced Duplicator 2-" folder.
+1. Open "parts" folder.
+1. Open "case" and spawn it somewhere.
+1. Open "motherboard" and spawn it.
+1. Grab motherboard with physgun and unfreeze it by pressing "R".
+1. Move it into case around 3 sockets, they should connect.
+1. Freeze motherboard and correct position if needed.
+1. Open "cpu" file and place it near PC.
+1. Grab it by pointing to board part (not props or e2 chip!) using physgun and unfreeze (press R).
+1. Move it to top of motherboard and when you will see yellow line press right mouse click and release left & right mouse keys.
+1. CPU should move to socket and stay frozen without moving or hang down if everything is correct.
+1. Now open "gpu" file and place it near PC.
+1. Grab it and unfreeze.
+1. Move it into first black socket at left-middle part of board.
+1. Again freeze it and release mouse keys when you will see yellow line.
+1. [ next steps comming soon ]
+1. You are ready to startup your PC.
+
+## With advdupe2 - minimum configuration
+1. Do steps 1-7 from previous list.
+1. [ coming soon ]
 
 ## Manual creation
 1. Copy folder alx_pc from expression2 to "Steam\steamapps\common\GarrysMod\garrysmod\data\expression2".
