@@ -1,3 +1,5 @@
+**THIS INFORMATION IS OUTDATED (for v1.1) AND WILL BE UPDATED BIT LATER**
+
 # Requirements
 - legal [Garry's Mod](http://store.steampowered.com/app/4000/) Game copy.
 - [Wiremod](http://steamcommunity.com/sharedfiles/filedetails/?id=160250458) addon installed
