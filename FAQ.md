@@ -1,3 +1,5 @@
+**THIS INFORMATION IS OUTDATED (for v1.1) AND WILL BE UPDATED BIT LATER**
+
 Q: How to open BMP file?<br>
 A: You need set file extension to "bmp" or it wont open file!
 
