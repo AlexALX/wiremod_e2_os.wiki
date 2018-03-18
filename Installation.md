@@ -12,8 +12,8 @@
 
 ## Recommended e2 settings
 - wire_expression2_unlimited 1
-- sbox_maxwire_dataplugs 50 or more in multiplayer
-- sbox_maxwire_datasockets 50 or more in multiplayer
+- sbox_maxwire_plugs 50 or more in multiplayer
+- sbox_maxwire_sockets 50 or more in multiplayer
 
 ### Or even better:
 - wire_expression2_quotatick 300000
