@@ -26,7 +26,7 @@ For work faster (warning: it can make lags for your!).
 
 ## With advdupe2
 This is full setup in singleplayer or multiplayer with socket/plug limits 50+, if you playing multiplayer and have 20 plug/socket limit then use minimum pc configuration (see below).
-*Recommended to watch this video:* https://youtu.be/jfFnVnX7Kwg (first 5-10 minutes)
+**Recommended to watch this video:** https://youtu.be/jfFnVnX7Kwg (first 5-10 minutes)
 1. Download repo as zip https://github.com/AlexALX/wiremod_e2_os/archive/master.zip
 1. Extract files somewhere.
 1. Copy folder "alx_pc" from advdupe2 folder to "Steam\steamapps\common\GarrysMod\garrysmod\data\advdupe2\".
