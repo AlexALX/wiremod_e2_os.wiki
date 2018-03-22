@@ -47,7 +47,7 @@ There is two variants of assembling pc:
 - Grab motherboard with physgun and unfreeze it by pressing "R".
 - Move it into case around 3 sockets, they should connect.
 - Freeze motherboard and correct position if needed.
-4. If you are assembling minimum PC configuration:
+4. If you are assembling **minimum PC configuration**:
 - Open "motherboard" and spawn it.
 - Go to back side of motherboard.
 - Remove 3 plugs on back side, because in other case you will hit plugs limit.
@@ -57,14 +57,26 @@ There is two variants of assembling pc:
 1. CPU should move to socket and stay frozen without moving or hang down if everything is correct.
 1. Now open "gpu" file and place it near PC.
 1. Grab it and unfreeze.
-1. Move it into first black socket at left-middle part of board.
-1. Again freeze it and release mouse keys when you will see yellow line.
-1. [ next steps comming soon ]
+1. Move it into any black socket at left-middle part of board until you see yellow line.
+1. Again freeze it and release mouse keys.
+1. Now spawn HDD Controller with **4 ports for full PC** or **2 ports for minimum pc configuration**.
+1. Move it to free black socket in board in case of 4 port controller, or to any white sockets for 2 ports controller.
+1. Now spawn sound card, and move it to any white socket in same way. You can skip this if you don't want to play sounds, PC can work without sound card.
+1. If you are doing **full pc configuration** - then also spawn usb controller and network controller and move them into free white sockets.
+1. Now you need to spawn EGP Screen from "devices" folder, and place it somewhere near PC.
+1. You also need to spawn HDD from "devices" folder an freeze somewhere in case or near motherboard.
+1. Now open "cables" folder.
+1. Spawn an "hdmi" cable, then connect one side to EGP Screen, and second to any socket on GPU (green card with two hdmi sockets).
+1. Spawn an "sata" cable and connect one side to any port on hdd controller, and second side to HDD.
+1. **Full PC Configuration:**
+- Spawn an "frontpanel buttons" cable, and then connect one side to motherboard red socket near BIOS (right-bottom side of board), and second side to red socket on frontpanel of case.
+- Spawn an "frontpanel usb" cable, and then connect one side to socket on USB controller, and second end to blue socket on frontpanel in case.
+22. **Minimum PC Configuration:** 
+- Spawn two wire buttons (without toggle checkbox)
+- Connect wire input "G" on motherboard red socket near BIOS (right-bottom side of board) to one button and it will become Power button
+- Connect "H" input to second button and it act as Reset button.
+23. 
 1. You are ready to startup your PC.
-
-## With advdupe2 - minimum configuration
-1. Do steps 1-7 from previous list.
-1. [ coming soon ]
 
 ## Manual creation
 **THIS INFORMATION IS OUTDATED**
