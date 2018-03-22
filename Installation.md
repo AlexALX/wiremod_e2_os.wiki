@@ -23,24 +23,35 @@
 For work faster (warning: it can make lags for your!).
 
 # Installation
-
-## With advdupe2
-This is full setup in singleplayer or multiplayer with socket/plug limits 50+, if you playing multiplayer and have 20 plug/socket limit then use minimum pc configuration (see below).
-
-**Recommend to watch this video:** https://youtu.be/jfFnVnX7Kwg (first 5-10 minutes)
 1. Download repo as zip https://github.com/AlexALX/wiremod_e2_os/archive/master.zip
 1. Extract files somewhere.
 1. Copy folder "alx_pc" from advdupe2 folder to "Steam\steamapps\common\GarrysMod\garrysmod\data\advdupe2\".
 1. Start the game.
+1. Make sure that you have wiremod and advdupe2 addons installed.
+
+# Assembling PC
+
+There is two variants of assembling pc:
+- assemble full pc, this variant is working only if you playing singleplayer or in multiplayer with socket/plug limits 50 or more
+- assemble minimum working pc configuration, this variant must be chosen if you are playing multiplayer and have 20 plug/socket limit.
+
+**Recommend to watch this video:** https://youtu.be/jfFnVnX7Kwg (first 5-10 minutes)
+
+## So here is steps:
 1. Get advanced duplicator 2 tools in hand.
 1. Open "alx_pc" folder inside "-Advanced Duplicator 2-" folder.
 1. Open "parts" folder.
-1. Open "case" and spawn it somewhere.
-1. Open "motherboard" and spawn it.
-1. Grab motherboard with physgun and unfreeze it by pressing "R".
-1. Move it into case around 3 sockets, they should connect.
-1. Freeze motherboard and correct position if needed.
-1. Open "cpu" file and place it near PC.
+1. Now if you are assembling **full PC**:
+- Open "case" and spawn it somewhere.
+- Open "motherboard" and spawn it.
+- Grab motherboard with physgun and unfreeze it by pressing "R".
+- Move it into case around 3 sockets, they should connect.
+- Freeze motherboard and correct position if needed.
+4. If you are assembling minimum PC configuration:
+- Open "motherboard" and spawn it.
+- Go to back side of motherboard.
+- Remove 3 plugs on back side, because in other case you will hit plugs limit.
+5. Open "cpu" file and place it near PC.
 1. Grab it by pointing to board part (not props or e2 chip!) using physgun and unfreeze (press R).
 1. Move it to top of motherboard and when you will see yellow line press right mouse click and release left & right mouse keys.
 1. CPU should move to socket and stay frozen without moving or hang down if everything is correct.
