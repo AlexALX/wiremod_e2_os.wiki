@@ -62,7 +62,7 @@ There is two variants of assembling pc:
 1. Now spawn HDD Controller with **4 ports for full PC** or **2 ports for minimum pc configuration**.
 1. Move it to free black socket in board in case of 4 port controller, or to any white sockets for 2 ports controller.
 1. Now spawn sound card, and move it to any white socket in same way. You can skip this if you don't want to play sounds, PC can work without sound card.
-1. If you are doing **full pc configuration** - then also spawn usb controller and network controller and move them into free white sockets.
+1. If you are doing **full pc configuration** - then you can spawn usb controller and network controller and move them into free white sockets, but its not necessary.
 1. Now you need to spawn EGP Screen from "devices" folder, and place it somewhere near PC.
 1. You also need to spawn HDD from "devices" folder an freeze somewhere in case or near motherboard.
 1. Now open "cables" folder.
@@ -70,13 +70,25 @@ There is two variants of assembling pc:
 1. Spawn an "sata" cable and connect one side to any port on hdd controller, and second side to HDD.
 1. **Full PC Configuration:**
 - Spawn an "frontpanel buttons" cable, and then connect one side to motherboard red socket near BIOS (right-bottom side of board), and second side to red socket on frontpanel of case.
-- Spawn an "frontpanel usb" cable, and then connect one side to socket on USB controller, and second end to blue socket on frontpanel in case.
+- Spawn an "frontpanel usb" cable if you have usb controller, and then connect one side to socket on USB controller, and second end to blue socket on frontpanel in case.
+- Spawn another "sata" cable and connect one side to hdd controller, and second to frontpanel (inside case) sata port.
 22. **Minimum PC Configuration:** 
 - Spawn two wire buttons (without toggle checkbox)
 - Connect wire input "G" on motherboard red socket near BIOS (right-bottom side of board) to one button and it will become Power button
 - Connect "H" input to second button and it act as Reset button.
-23. 
+23. If you have sound card - spawn an Speaker from "parts" folder, and connect plug from speaker inside sound card socket.
+1. Spawn an PS2 Keyboard from "devices" folder and connect its plug to purple socket on motherboard (most top-left socket before any other sockets).
 1. You are ready to startup your PC.
+
+# Booting and installing OS
+1. For install OS you need to spawn any cd drive from "devices" folder and connect it to frontpanel esata or to sata controller directly.
+1. Spawn an "alxos_setup" disc from "discs" folder.
+1. Go to BIOS by pressing "DEL" while boot.
+1. Choose CD Drive as bootable device and press F8 to save it.
+1. If everything done correct - after reboot you will boot into installing os program.
+1. Create WM1 file system on HDD and then install OS to it.
+1. If everything correct - after reboot you will boot from installed OS, congratulations!
+1. Now you can do other stuff what you want to and may spawn some other devices or whatever.
 
 ## Manual creation
 **THIS INFORMATION IS OUTDATED**
