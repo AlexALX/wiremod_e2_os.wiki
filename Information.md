@@ -1,4 +1,4 @@
-**THIS INFORMATION IS OUTDATED (for v1.1) AND WILL BE UPDATED BIT LATER**
+**PAGE UNDER CONSTRUCTION, Information may be wrong**
 
 ## Limitations
 - you can't save full hdd in one dupe with more that one bank with advdupe1, so advdupe2 is **required**
