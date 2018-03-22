@@ -1,9 +1,7 @@
 **THIS INFORMATION IS OUTDATED (for v1.1) AND WILL BE UPDATED BIT LATER**
 
 ## Limitations
-- 4 max hdd supported
-- for correct saving HDD information you need save it in separated dupe
-- you can't save full hdd in one dupe more that one bank with advdupe1 or two banks with advdupe2
+- you can't save full hdd in one dupe with more that one bank with advdupe1, so advdupe2 is **required**
 - file system is very slow without "wire_epxression2_unlimited" or tick/soft quota tweaks
 
 ## Sidenotes
@@ -13,7 +11,6 @@
 
 ## Known issues
 - sometimes e2 chips may crash due to tick quota or unknown function call
-- keyboard input have sometimes big delay in multiplayer or not work correct
 - **Wire EEPROM leads to data loss after respawn, its wiremod bug, don't use it for now**
 
 # Specifications
@@ -24,7 +21,8 @@
 - Max bank count: 4 (can be extended)  
 
 ## HDD Controller
-- Max connected HDDs: 4 
+- Max connected HDDs in PCIE bus: 4 (can be extended by modifying code)
+- Max connected HDDs in PCI bus: 2 (can be extended by modifying code)
 
 ## CD Drive
 - Support from Mini-CD (14KB) to BDXL (1724KB) virtual wiremod discs.
@@ -59,6 +57,7 @@
 - 1 short with different frequencies - CPU error  
 - 1 long 3 short - GPU error  
 - 1 long 2 short - GPU EGP limits error  
-- 2 long - Keyboard error  
+- 2 long - Keyboard error
+- 3 long - no EGP connected
 - 1 very long - Null Byte error  
 - 2 short - bad sound card
