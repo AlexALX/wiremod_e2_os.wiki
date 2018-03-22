@@ -36,6 +36,7 @@ There is two variants of assembling pc:
 - assemble minimum working pc configuration, this variant must be chosen if you are playing multiplayer and have 20 plug/socket limit.
 
 **Recommend to watch this video:** https://youtu.be/jfFnVnX7Kwg (first 5-10 minutes)
+**And russian version:** https://www.youtube.com/watch?v=ciM0uYEN5yw
 
 ## So here is steps:
 1. Get advanced duplicator 2 tools in hand.
