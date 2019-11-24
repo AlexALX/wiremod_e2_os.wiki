@@ -22,6 +22,9 @@
 
 For work faster (warning: it can make lags for your!).
 
+Also its good to enable http e2 extention for internet dash via command: **wire_expression2_extension_enable http**
+And you can enable also **propcore**, **file**, **sound** if they not enabled already.
+
 # Installation
 1. Download repo as zip https://github.com/AlexALX/wiremod_e2_os/archive/master.zip
 1. Extract files somewhere.
