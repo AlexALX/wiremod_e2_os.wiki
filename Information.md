@@ -1,11 +1,11 @@
 **PAGE UNDER CONSTRUCTION, Information may be wrong**
 
 ## Limitations
-- you can't save full hdd in one dupe with more that one bank with advdupe1, so advdupe2 is **required**
-- file system is very slow without "wire_epxression2_unlimited" or tick/soft quota tweaks
+- you can't save full pc with hdd in one dupe with more that one bank with advdupe1 or gmod duplicator, so advdupe2 is **required**
+- file system and pc itself is very slow without "wire_epxression2_unlimited" or tick/soft quota tweaks
 
 ## Sidenotes
-- pc noise sound is from css, so without it you don't hear this sound
+- PC fan noise sound is from Counter-Strike Source, so without it you don't hear this sound
 - there is no scroll in directory listing
 - there is no way to restore damaged system
 
