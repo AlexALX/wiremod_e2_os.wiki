@@ -138,7 +138,9 @@ Other ALX PC components generally follow the same principles. If a component is 
 
 ### Other Components
 Other ALX PC components can be created using the same general approach described above. The exact connections depend on the component.
-<br>Check the source code of the corresponding E2 chip for its `@inputs` and `@outputs` definitions, then connect each input and output according to its type and purpose.
-<br>The source code can be found in the [`expression2/alx_pc`](https://github.com/AlexALX/wiremod_e2_os/tree/master/expression2/alx_pc) directory.
+
+Check the source code of the corresponding E2 chip for its `@inputs` and `@outputs` definitions, then connect each input and output according to its type and purpose.
+
+The source code can be found in the [`expression2/alx_pc`](https://github.com/AlexALX/wiremod_e2_os/tree/master/expression2/alx_pc) directory.
 
 **Have fun. :)**
