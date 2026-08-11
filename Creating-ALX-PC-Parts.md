@@ -11,7 +11,7 @@
 ### BIOS / Chipset
 
 1. Place an E2 chip somewhere with the `BIOS_Chipset.txt` file.
-2. Spawn one **DHDD** (it is in the Wiremod tab) which will be used as the BIOS ROM.
+2. Spawn one **DHDD** (it is in the Wiremod - Memory tab) which will be used as the BIOS ROM.
 3. Spawn any prop or entity which will be used as the Beep Speaker.
 4. Get the **Plugs** tool from the Wiremod tab.
 5. Spawn different types of sockets **by right-clicking** with the Plugs tool for the different bus types. The socket model can be changed to any model you prefer.
@@ -35,8 +35,11 @@
 | `Power`            | `number`   | Power button, can be connected directly or through a socket | `H`            |
 | `Reset`            | `number`   | Reset button, can be connected directly or through a socket | `G`            |
 | `NoFanSound`       | `number`   | Optional. Set to `1` to disable fan sound                   | `0`            |
+| `NullByte`         | `string`   | Legacy. Null byte input for compatibility with older Wiremod versions | — |
 
-> `Power` and `Reset` buttons can be connected directly to the BIOS inputs. Alternatively, they can be connected through a socket, as used in the ALX PC setup.
+> `Power` and `Reset` buttons can be connected directly to the BIOS inputs. Alternatively, they can be connected through a socket, as used in the ALX PC setup. **When using Wire Buttons, make sure the `TOGGLE` option is disabled.**
+
+> **Legacy:** The `NullByte` input is from an older version of the BIOS. A Wire Gate **"To Character"** was previously required to provide it, but this is no longer needed.
 
 #### BIOS Outputs
 
@@ -47,7 +50,7 @@
 | `PowerInd` | `number` | Connect to a Wire Indicator or other device                                         | —              |
 | `HDDInd`   | `number` | Connect to a Wire Indicator or other device                                         | —              |
 
-> PowerInd and HDDInd output 1 or 0.
+> `PowerInd` and `HDDInd` output `1` or `0`. They can be connected to **Wire Indicators**, available under **Visuals → Indicators → Indicator**.
 
 ### CPU
 1. Spawn a **Plug** using the same socket model selected for `CPU_SOCKET`.
@@ -110,22 +113,22 @@
 > `Busy` indicates HDD Controller activity and works similarly to the motherboard HDD activity indicator.
 
 ### HDD
-1. Spawn "HDD.txt" on some prop or anything else.
-1. Spawn an DHDD near it. You can spawn up to 4 DHDD's in default configuration (you can extend that by editing HDD code). Each DHDD can hold up to 1 MB of data.
-1. Spawn socket what you used on hdd controller.
-1. Use this information for connect inputs on CPU chip:
+1. Spawn an `HDD.txt` E2 chip on any prop or other entity.
+2. Spawn a **DHDD** near it. You can spawn up to **4 DHDDs** in the default configuration. This limit can be extended by editing the HDD code.
+3. Each DHDD can hold up to **1 MB** of data.
+4. Spawn a socket using the same socket model used for the HDD Controller.
+5. Use the following information to connect the HDD inputs and output:
 
-*[ coming soon ]*
+#### Inputs
+| Input        | Type       | Connection                                        | ALX PC Default |
+| ------------ | ---------- | ------------------------------------------------- | -------------- |
+| `PlugSocket` | `wirelink` | The socket used to connect the HDD                | —              |
+| `InA`        | `number`   | The selected letter input of the socket (`A`–`H`) | `A`            |
+| `Bank[1-4]`  | `wirelink` | DHDD used as a storage bank                       | —              |
 
-**UNDER CONSTRUCTION***
-7. Get Memory - DHDD tool and spawn 1 or more HDD Banks near HDD chip.
-8. Spawn one more DHDD for BIOS ROM.
-9. Spawn two wire buttons (power/reset) without TOGGLE checkbox.
-10. Spawn EGP, Digital Screen.
-11. Spawn two wire indicators (Visuals->Indicators->Indicator).
-12. Spawn any prop as BIOS Speaker.
-13. Spawn Wire Gate "To Character" (connect NullByte on BIOS to Out on this gate).
-14. Connect everything between chips using Wiring tool, don't forget connect every chip to BIOS.
-15. If everything connected correct - you can boot PC now.
+#### Outputs
+| Output  | Type     | Connection                                             | ALX PC Default |
+| ------- | -------- | ------------------------------------------------------ | -------------- |
+| `EntID` | `number` | Connect to the selected letter input of the HDD socket | `A`            |
 
 Have fun. :)
