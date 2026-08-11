@@ -63,21 +63,18 @@
 > **Note:** The **Plug** entity acts as the board and is inserted into the CPU socket. `InA` must use the same letter selected for the CPU socket and the Plug. `A` is used by default in ALX PC.
 
 ### GPU
-
 1. Spawn a **Plug** using the same socket model selected for `PCIE_SOCKET`.
 2. Spawn a `GPU.txt` E2 chip on this Plug.
 3. Insert the Plug into the PCIe socket.
 4. Use the following information to connect the GPU inputs and output:
 
 #### Inputs
-
 | Input           | Type       | Connection                                          | ALX PC Default |
 | --------------- | ---------- | --------------------------------------------------- | -------------- |
 | `Board`         | `wirelink` | The **Plug** entity used as the GPU board           | —              |
 | `InA`           | `number`   | The selected letter input of the GPU Plug (`A`–`H`) | `A`            |
 | `ScreenSockG_0` | `number`   | Letter of the first screen socket (`A`–`H`)         | `G`            |
 | `ScreenSockG_1` | `number`   | Letter of the second screen socket (`A`–`H`)        | `G`            |
-
 
 | Output  | Type     | Connection                                                  | ALX PC Default |
 | ------- | -------- | ----------------------------------------------------------- | -------------- |
@@ -86,12 +83,31 @@
 > **Note:** `Board` and `InA` work the same way as on the CPU. The GPU provides two screen sockets for connecting compatible screen devices. Both screen sockets use `G` by default in ALX PC. `EntID` must be connected to the selected letter input of both screen sockets.
 
 ### HDD Controller
-1. Spawn an plug what you used for PCIE_SOCKET or PCI_SOCKET.
-1. Spawn an "HDD_Controller.txt" chip on board.
-1. Spawn 1-4 sockets on board what will be used as SATA ports. If you are building PCI card then max sockets are limited to 2.
-1. Use this information for connect inputs on CPU chip:
+1. Spawn a **Plug** using the same socket model selected for `PCIE_SOCKET` or `PCI_SOCKET`.
+2. Spawn an `HDD_Controller.txt` E2 chip on the Plug.
+3. Spawn **1–4 sockets** on the board to be used as SATA ports. If you are building a PCI card, the maximum number of SATA sockets is **2 by default**. This limit can be changed in function `pcie_init` inside the HDD Controller code.
+4. Insert the Plug into the corresponding PCIe or PCI socket.
+5. Use the following information to connect the HDD Controller inputs and outputs:
 
-*[ coming soon ]*
+#### Inputs
+| Input        | Type       | Connection                                              | ALX PC Default |
+| ------------ | ---------- | ------------------------------------------------------- | -------------- |
+| `Board`      | `wirelink` | The **Plug** entity used as the HDD Controller board    | —              |
+| `InA`        | `number`   | The selected letter input of the Plug (`A`–`H`)         | `A`            |
+| `SATA_[0-3]` | `number`   | The selected letter input of the SATA sockets (`A`–`H`) | `A`            |
+
+#### Outputs
+| Output    | Type     | Connection                                                                    | ALX PC Default |
+| --------- | -------- | ----------------------------------------------------------------------------- | -------------- |
+| `CurTask` | `table`  | Current task progress: `[1]` = current value, `[2]` = maximum value           | —              |
+| `EntID`   | `number` | Connect to the selected letter input of all SATA sockets                      | `A`            |
+| `Ind`     | `number` | Controller power indicator, `1` when the controller is powered, `0` otherwise | —              |
+| `Busy`    | `number` | Activity indicator; `1` when a task is active, `0` otherwise                  | —              |
+
+> **Note:** All SATA sockets must use the same letter. `SATA_0`–`SATA_3` must be set to the letter selected for the corresponding SATA Plug/board. `EntID` must be connected to the selected letter input of all SATA sockets.
+
+> `Ind` indicates whether the HDD Controller is powered. This can be useful for devices such as flash drives that have their own indicators.
+> `Busy` indicates HDD Controller activity and works similarly to the motherboard HDD activity indicator.
 
 ### HDD
 1. Spawn "HDD.txt" on some prop or anything else.
