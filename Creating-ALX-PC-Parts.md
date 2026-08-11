@@ -79,9 +79,9 @@
 | `ScreenSockG_1` | `number`   | Letter of the second screen socket (`A`–`H`)        | `G`            |
 
 
-| Output  | Type     | Connection                                                  |
-| ------- | -------- | ----------------------------------------------------------- |
-| `EntID` | `number` | Connect to the selected letter input of both screen sockets |
+| Output  | Type     | Connection                                                  | ALX PC Default |
+| ------- | -------- | ----------------------------------------------------------- | -------------- |
+| `EntID` | `number` | Connect to the selected letter input of both screen sockets | `G`            |
 
 > **Note:** `Board` and `InA` work the same way as on the CPU. The GPU provides two screen sockets for connecting compatible screen devices. Both screen sockets use `G` by default in ALX PC. `EntID` must be connected to the selected letter input of both screen sockets.
 
