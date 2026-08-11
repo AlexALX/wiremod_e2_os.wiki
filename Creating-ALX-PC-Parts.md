@@ -59,9 +59,9 @@ Other ALX PC components generally follow the same principles. If a component is 
 
 ### Automatic Board registration
 
-CPU, GPU, and HDD Controller chips automatically register themselves on **Port A** through the `Board:wirelink`. The chip writes its own entity ID to `Board["A"]` during initialization.
+CPU, GPU, and HDD Controller chips automatically register themselves on **Plug input A** through the `Board:wirelink`. The chip writes its own entity ID to `Board["A"]` during initialization.
 
-**Port A is used by default and can be changed in the chip's code** if a different board port is required. Additional board connections can use the remaining ports (**B–H**) as required.
+**Plug input A is used by default and can be changed in the chip's code** if a different board input is required. Additional board connections can use the remaining inputs (**B–H**) as required.
 
 
 ### CPU
