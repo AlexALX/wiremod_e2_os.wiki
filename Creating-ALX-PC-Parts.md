@@ -50,18 +50,40 @@
 > PowerInd and HDDInd output 1 or 0.
 
 ### CPU
-1. Spawn an plug with model what you used for CPU_SOCKET.
-1. Spawn an "CPU.txt" chip on this plug or so.
-1. Use this information for connect inputs on CPU chip:
+1. Spawn a **Plug** using the same socket model selected for `CPU_SOCKET`.
+2. Spawn a `CPU.txt` E2 chip on this Plug.
+3. Insert the Plug into the CPU socket.
+4. Use the following information to connect the CPU inputs:
 
-*[ coming soon ]*
+| Input   | Type       | Connection                                          | ALX PC Default |
+| ------- | ---------- | --------------------------------------------------- | -------------- |
+| `Board` | `wirelink` | The **Plug** entity used as the CPU board           | —              |
+| `InA`   | `number`   | The selected letter input of the CPU Plug (`A`–`H`) | `A`            |
+
+> **Note:** The **Plug** entity acts as the board and is inserted into the CPU socket. `InA` must use the same letter selected for the CPU socket and the Plug. `A` is used by default in ALX PC.
 
 ### GPU
-1. Spawn an plug with model what you used for PCIE_SOCKET.
-1. Spawn an "GPU.txt" chip on this plug or so.
-1. Use this information for connect inputs on CPU chip:
 
-*[ coming soon ]*
+1. Spawn a **Plug** using the same socket model selected for `PCIE_SOCKET`.
+2. Spawn a `GPU.txt` E2 chip on this Plug.
+3. Insert the Plug into the PCIe socket.
+4. Use the following information to connect the GPU inputs and output:
+
+#### Inputs
+
+| Input           | Type       | Connection                                          | ALX PC Default |
+| --------------- | ---------- | --------------------------------------------------- | -------------- |
+| `Board`         | `wirelink` | The **Plug** entity used as the GPU board           | —              |
+| `InA`           | `number`   | The selected letter input of the GPU Plug (`A`–`H`) | `A`            |
+| `ScreenSockG_0` | `number`   | Letter of the first screen socket (`A`–`H`)         | `G`            |
+| `ScreenSockG_1` | `number`   | Letter of the second screen socket (`A`–`H`)        | `G`            |
+
+
+| Output  | Type     | Connection                                                  |
+| ------- | -------- | ----------------------------------------------------------- |
+| `EntID` | `number` | Connect to the selected letter input of both screen sockets |
+
+> **Note:** `Board` and `InA` work the same way as on the CPU. The GPU provides two screen sockets for connecting compatible screen devices. Both screen sockets use `G` by default in ALX PC. `EntID` must be connected to the selected letter input of both screen sockets.
 
 ### HDD Controller
 1. Spawn an plug what you used for PCIE_SOCKET or PCI_SOCKET.
