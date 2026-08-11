@@ -2,6 +2,23 @@
 
 > **Warning:** This documentation is incomplete and may not cover all current ALX PC features.
 
+## Screens
+
+### EGP Screen
+A screen based on Wiremod EGP that displays graphics rendered directly by Expression2.
+
+### Digital Screen
+Supports displaying images up to 512×512 pixels with optional resizing.
+
+### Quad Digital Screen
+A screen device that uses four Digital Screens to display images up to 1024×1024 pixels.
+
+### ZGPU Screen Renderer
+A beta image renderer for Wiremod ZGPU.
+<br>It uses a bridge between Expression 2 and ZASM to render images through a ZASM program, with support for images up to 512×512 pixels.
+
+See the [ZGPU Screen Renderer](https://github.com/AlexALX/wiremod_e2_os/blob/master/gpuchip/alx_pc/image_renderer.txt) source if interested.
+
 ## Storage
 
 ### Wire Dupable HDD
