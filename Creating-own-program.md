@@ -2,10 +2,10 @@
 
 This page explains how to create a custom program for ALX Wiremod E2 OS using the current program architecture.
 
-Programs are separated into two parts:
+Programs can run on the CPU, GPU, or both depending on their purpose.
 
-* **CPU side** — registers the program and starts it on the GPU.
-* **GPU side** — contains the actual program implementation and its initialization function.
+- **CPU side** — contains the program logic that runs on the CPU. If the program requires GPU functionality, the CPU side can start the corresponding GPU program.
+- **GPU side** — contains the program implementation that runs on the GPU. This is required when the program needs GPU functionality, such as displaying output on a screen.
 
 ## 1. Create the Program
 
