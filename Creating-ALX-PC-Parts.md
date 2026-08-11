@@ -57,6 +57,13 @@ Other ALX PC components generally follow the same principles. If a component is 
 
 > `PowerInd` and `HDDInd` output `1` or `0`. They can be connected to **Wire Indicators**, available under **Visuals → Indicators → Indicator**.
 
+### Automatic Board registration
+
+CPU, GPU, and HDD Controller chips automatically register themselves on **Port A** through the `Board:wirelink`. The chip writes its own entity ID to `Board["A"]` during initialization.
+
+**Port A is used by default and can be changed in the chip's code** if a different board port is required. Additional board connections can use the remaining ports (**B–H**) as required.
+
+
 ### CPU
 1. Spawn a **Plug** using the same socket model selected for `CPU_SOCKET`.
 2. Spawn a `CPU.txt` E2 chip on this Plug.
