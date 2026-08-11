@@ -1,15 +1,17 @@
 # Creating ALX PC Parts
-This page explains how to create and connect the main ALX PC components, including the BIOS, CPU, GPU, HDD Controller, and HDD.
+This page explains how to manually create ALX PC parts from their E2 source code.
 
-The examples cover the general connection principles used by ALX PC parts, including **Plugs, sockets, board connections, inputs, outputs, and configurable socket letters**.
+The examples cover the main components, including the BIOS, CPU, GPU, HDD Controller, and HDD. They explain the general connection principles used by ALX PC parts, including **Plugs, sockets, board connections, inputs, outputs, and configurable socket letters**.
 
-Other ALX PC components generally follow the same principles. If a component is not documented separately, check its E2 source code for the `@inputs` and `@outputs` definitions.
+Other ALX PC components generally follow the same principles. If a component is not documented separately, check its E2 source code for the `@inputs` and `@outputs` definitions and connect them according to their type and purpose.
 
-## Manual creation parts and PC from source code
-1. Copy folder alx_pc from expression2 to "Steam\steamapps\common\GarrysMod\garrysmod\data\expression2".
-1. Start the game.
-1. Get Wiremod tab - Chips, Gates - Expression 2 Tool in hands.
-1. Open folder "alx_pc" in e2 editor.
+## Preparing the Source Code
+
+1. Copy the `alx_pc` folder from `expression2` to:
+   `Steam\steamapps\common\GarrysMod\garrysmod\data\expression2`
+2. Start the game.
+3. Get **Wiremod → Chips, Gates → Expression 2 Tool** in your hands.
+4. Open the `alx_pc` folder in the E2 editor.
 
 ### BIOS / Chipset
 
