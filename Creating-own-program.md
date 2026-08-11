@@ -1,63 +1,132 @@
-# Creating own Program
+# Creating Own Program
 
-> **Warning:** This documentation is outdated and may not work with the current version of ALX PC.
+This page explains how to create a custom program for ALX Wiremod E2 OS using the current program architecture.
 
-If you want create own program for this OS, then here instruction:
+Programs are separated into two parts:
 
-For example you want to create some graphics program what will draw on EGP, then:
+* **CPU side** — registers the program and starts it on the GPU.
+* **GPU side** — contains the actual program implementation and its initialization function.
 
-1. Create file "testprog" inside alx_pc\gpu\alxos\ folder.
-2. Place this content here:
+## 1. Create the Program
+
+Create a new E2 source file inside:
+
+```text
+alx_pc/gpu/alxos/
 ```
-@name Test Prog
-if (INCLUDE) {
+
+For example:
+
+```text
+testprog.txt
+```
+
+The program should include the GPU ALXOS main library and provide an initialization function:
+
+```e2
+@name Test Program
 
 #include "alx_pc/gpu/alxos/_main_"
 
 function alxos_testprog_init(Args:table) {
-print("HELLO")
-
-#DsHandler = "alxos_testprog_ds"
-#KeyHandler = "alxos_testprog_key"
-
-}
-
+    print("HELLO")
 }
 ```
-3. Open file alx_pc\gpu\alxos\_prog_.txt and add to the end (before last }):
+
+The initialization function receives the arguments passed to the program.
+
+## 2. Register the Program on the GPU
+
+Open:
+
+```text
+alx_pc/gpu/alxos/_prog_.txt
 ```
+
+Add a program entry:
+
+```e2
 ALXOS_PROGS["alxos_testprog",number] = 1
 function alxos_testprog(Args:table) {
-    INCLUDE = 1
     #include "alx_pc/gpu/alxos/testprog"
-    INCLUDE = 0
     alxos_testprog_init(Args)
 }
 ```
-4. Open file alx_pc\cpu\alxos\_prog_.txt and add to the end (same before last }):
+
+The name used in `ALXOS_PROGS` is the program name used by ALXOS when launching the program.
+
+## 3. Register the Program on the CPU
+
+Open:
+
+```text
+alx_pc/cpu/alxos/_prog_.txt
 ```
+
+Add the CPU-side launcher:
+
+```e2
 ALXOS_PROGS["alxos_testprog",number] = 1
 function alxos_testprog(FInfo:table) {
-    dsSendDirect("alxos_runprog",E2_GPU,table("alxos_testprog"))
+    dsSendDirect("alxos_runprog",E2_GPU,table("alxos_testprog",FInfo))
 }
 ```
-5. Save all files what you edited.
-6. Open alx_pc\CPU.txt file and upload it into CPU chip.
-7. Open alx_pc\GPU.txt file and upload it into GPU chip.
-8. Reboot system.
-9. Create text file with content "alxos_testprog", then upload it to some folder and name as testprog.e2e (extension is important!).
-10. If everything done correct - if you execute created file it will print "HELLO" into your chat/console.
 
-Now you have to use some build-in functions for manage what you want, you need to look inside other programs to understand how it works. You can add own persist and inputs/outputs in your program and it will be added to gpu automatically. But please keep in mind - variable names/functions must have unique names to prevent share problems!
+The CPU does not contain the program implementation. It sends a request to the GPU to run the registered GPU program.
 
-Anyway small list of main functions/variables (for GPU):
+## 4. Update the CPU and GPU
+
+After adding or changing a program:
+
+1. Save all modified files.
+2. Upload the updated `CPU.txt` to the CPU chip.
+3. Upload the updated `GPU.txt` to the GPU chip.
+4. Reboot the system.
+5. Create a text file inside ALX OS containing `alxos_testprog` and name it `testprog.e2e` (**the extension is important!**).
+6. If everything is configured correctly, executing the created file will print `HELLO` to your chat/console.
+
+Now you have to use the built-in functions to manage what you want. You should look inside other programs to understand how they work.
+
+You can add your own `persist` variables and `inputs`/`outputs` to your program, and they will be added to the GPU automatically. Keep in mind that variable and function names must be unique to prevent conflicts between programs.
+
+Anyway, here is a small list of the main functions and variables for GPU programs:
+
+```text
+egpClear()  - clears EGP and GPU data
+DsHandler   - Direct Signal handler function
+KeyHandler  - keyboard handler function
 ```
-egpClear() - clear EGP and gpudata
-DsHandler - data signal handler function
-KeyHandler - keyboard handler
+
+Much of the other functionality can be found in:
+
+```text
+alx_pc/gpu_main_.txt
+alx_pc/gpu/alxos_main_.txt
 ```
 
-Much of other things look inside alx_pc\gpu\_main_.txt file and alx_pc\gpu\alxos\_main_.txt file.
-Also some other useful functions inside alx_pc\shared\ files.
+There are also useful functions in the `alx_pc/shared/` files.
 
-Good luck! And sorry for lack of documentation how to use all this stuff.
+**Good luck!** And sorry for the lack of documentation on how to use all this stuff.
+
+## Program Structure
+
+The current ALXOS program system uses the following structure:
+
+```text
+CPU
+ └─ ALXOS_PROGS
+      └─ sends alxos_runprog
+             ↓
+           GPU
+            └─ ALXOS_PROGS
+                 └─ includes program source
+                      └─ calls *_init()
+```
+
+Programs can use the existing ALXOS handlers and functions provided by the shared GPU code. Look at existing programs in:
+
+```text
+alx_pc/gpu/alxos/
+```
+
+for examples of GUI handling, keyboard input, Direct Signals, filesystem access, and other ALXOS functionality.
