@@ -1,4 +1,6 @@
-**THIS INFORMATION IS OUTDATED (for v1.1) AND WILL BE UPDATED BIT LATER**
+# Creating own Program
+
+> **Warning:** This documentation is outdated and may not work with the current version of ALX PC.
 
 If you want create own program for this OS, then here instruction:
 

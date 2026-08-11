@@ -1,7 +1,14 @@
-**SOME INFORMATION IS OUTDATED (for v1.1) AND WILL BE UPDATED BIT LATER**
+# ALX PC Wiki
 
-### [ReadMe](/AlexALX/wiremod_e2_os/blob/master/README.md)
-### [Information](/AlexALX/wiremod_e2_os/wiki/Information)  
-### [Installation](/AlexALX/wiremod_e2_os/wiki/Installation)  
-### [FAQ](/AlexALX/wiremod_e2_os/wiki/FAQ)  
-### [Story](/AlexALX/wiremod_e2_os/wiki/Story)  
+Welcome to the ALX PC Wiki.
+
+For a general overview of the project, its features and supported devices, see the [README](https://github.com/AlexALX/wiremod_e2_os/blob/master/README.md).
+
+## Wiki
+
+- [Installation](Installation) — how to install ALX PC and recommended Wiremod settings.
+- [Assembling ALX PC](Assembling-ALX-PC) — how to assemble an ALX PC from individual components and install the OS.
+- [Usage](Usage) — keyboard controls, BIOS beep codes, and system limitations.
+- [FAQ](FAQ) — common questions and known issues.
+- [Component Specifications](Components) — technical specifications of ALX PC components and file systems.
+- [History](History) — the history and development of the project.

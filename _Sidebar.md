@@ -1,0 +1,7 @@
+- [Home](Home)
+- [Installation](Installation)
+- [Assembling ALX PC](Assembling-ALX-PC)
+- [Usage](Usage)
+- [FAQ](FAQ)
+- [Component Specifications](Components)
+- [History](History)
