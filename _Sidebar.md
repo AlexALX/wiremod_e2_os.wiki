@@ -5,3 +5,5 @@
 - [FAQ](FAQ)
 - [Component Specifications](Components)
 - [History](History)
+- [Creating ALX PC Parts](Creating-ALX-PC-Parts)
+- [Creating own program](Creating-own-program)

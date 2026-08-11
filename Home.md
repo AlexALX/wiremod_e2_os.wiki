@@ -12,3 +12,8 @@ For a general overview of the project, its features and supported devices, see t
 - [FAQ](FAQ) — common questions and known issues.
 - [Component Specifications](Components) — technical specifications of ALX PC components and file systems.
 - [History](History) — the history and development of the project.
+
+## Development
+
+- [Creating ALX PC Parts](Creating-ALX-PC-Parts) — legacy documentation for creating ALX PC components from source code.
+- [Creating own program](Creating-own-program) — information about developing programs for ALX OS.
