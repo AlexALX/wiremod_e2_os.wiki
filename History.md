@@ -16,3 +16,13 @@ So all this stuff took some time to do and finally i got working version on wire
 With this project i got big experience of understanding how file systems works, also understand how to work with directly with bits.
 
 **Thanks for reading, i hope you will have some fun to play with it.**
+
+## 2026 Updates
+
+In 2026, I returned to the project mainly to fix compatibility issues with newer versions of Wiremod and get the old ALX PC working again.
+
+What started as a simple compatibility update gradually turned into a much larger development effort. I had always wanted to add proper image support and a MIDI player, and with the help of AI coding assistants, I finally had enough time to implement these features.
+
+During this work, I also came up with the idea of creating standalone devices. Image readers and other components could work independently from the full ALX PC while sharing the same low-level code and concepts.
+
+This eventually led to further refactoring and code unification, making it possible to reuse parts of the same implementation across standalone devices and the main ALX PC.
