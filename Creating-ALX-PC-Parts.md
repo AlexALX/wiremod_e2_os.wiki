@@ -1,7 +1,6 @@
 # Creating ALX PC Parts
 
-> **Warning:** This documentation is outdated and may not work with the current version of ALX PC.
-> It is kept for reference only.
+> **Warning:** This documentation is not completed and may not work with the current version of ALX PC.
 
 ## Manual creation parts and PC from source code
 1. Copy folder alx_pc from expression2 to "Steam\steamapps\common\GarrysMod\garrysmod\data\expression2".
