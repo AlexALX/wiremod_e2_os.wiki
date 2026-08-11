@@ -10,14 +10,6 @@
 1. Open folder "alx_pc" in e2 editor.
 
 ### BIOS / Chipset
-1. Place e2 chip somewhere with BIOS_Chipset.txt file.
-1. Get in hands Plugs tool from Wiremod tab.
-1. Spawn one DHDD (its in wiremod tab) what will be used as BIOS ROM.
-1. Spawn any prop or entity what will be use as Beep Speaker.
-1. Spawn different type of sockets (by right click) for different bus types.
-1. Use this information for connect inputs on BIOS:
-
-### BIOS / Chipset
 
 1. Place an E2 chip somewhere with the `BIOS_Chipset.txt` file.
 2. Spawn one **DHDD** (it is in the Wiremod tab) which will be used as the BIOS ROM.
@@ -30,6 +22,8 @@
 > The letter can be chosen freely, but it must match the letter of the corresponding Plug used as the board. 
 > All sockets of the same type must use the same letter. 
 > For example, if the PCI socket uses A, all PCI sockets must use A. PCIe sockets may also use A, while all PCIe sockets must use the same letter.
+
+#### BIOS Inputs
 
 | Input              | Type       | Connection                                                  | ALX PC Default |
 | ------------------ | ---------- | ----------------------------------------------------------- | -------------- |
@@ -45,7 +39,7 @@
 
 > `Power` and `Reset` buttons can be connected directly to the BIOS inputs. Alternatively, they can be connected through a socket, as used in the ALX PC setup.
 
-### BIOS Outputs
+#### BIOS Outputs
 
 | Output     | Type     | Connection                                                                          | ALX PC Default |
 | ---------- | -------- | ----------------------------------------------------------------------------------- | -------------- |
