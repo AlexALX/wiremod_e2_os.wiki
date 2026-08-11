@@ -16,5 +16,5 @@ For a general overview of the project, its features and supported devices, see t
 
 ## Development
 
-- [Creating ALX PC Parts](Creating-ALX-PC-Parts) - legacy documentation for creating ALX PC components from source code.
+- [Creating ALX PC Parts](Creating-ALX-PC-Parts) - documentation for creating ALX PC components from source code.
 - [Creating own program](Creating-own-program) - information about developing programs for ALX OS.
