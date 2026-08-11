@@ -8,7 +8,7 @@
 A screen based on Wiremod EGP that displays graphics rendered directly by Expression2.
 
 ### Digital Screen
-Supports displaying images up to 512×512 pixels with optional resizing.
+Supports displaying images up to 512×512 pixels. Images larger than 512×512 are automatically resized to fit the screen.
 
 ### Quad Digital Screen
 A screen device that uses four Digital Screens to display images up to 1024×1024 pixels.
