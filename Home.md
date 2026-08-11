@@ -6,14 +6,15 @@ For a general overview of the project, its features and supported devices, see t
 
 ## Wiki
 
-- [Installation](Installation) — how to install ALX PC and recommended Wiremod settings.
-- [Assembling ALX PC](Assembling-ALX-PC) — how to assemble an ALX PC from individual components and install the OS.
-- [Usage](Usage) — keyboard controls, BIOS beep codes, and system limitations.
-- [FAQ](FAQ) — common questions and known issues.
-- [Component Specifications](Components) — technical specifications of ALX PC components and file systems.
-- [History](History) — the history and development of the project.
+- [Installation](Installation) - how to install ALX PC and recommended Wiremod settings.
+- [Assembling ALX PC](Assembling-ALX-PC) - how to assemble an ALX PC from individual components and install the OS.
+- [Usage](Usage) - keyboard controls, BIOS beep codes, and system limitations.
+- [FAQ](FAQ) - common questions and known issues.
+- [Component Specifications](Components) - technical specifications of ALX PC components and file systems.
+- [Standalone Devices](Standalone-Devices) - standalone devices and their usage documentation.
+- [History](History) - the history and development of the project.
 
 ## Development
 
-- [Creating ALX PC Parts](Creating-ALX-PC-Parts) — legacy documentation for creating ALX PC components from source code.
-- [Creating own program](Creating-own-program) — information about developing programs for ALX OS.
+- [Creating ALX PC Parts](Creating-ALX-PC-Parts) - legacy documentation for creating ALX PC components from source code.
+- [Creating own program](Creating-own-program) - information about developing programs for ALX OS.

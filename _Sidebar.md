@@ -6,6 +6,7 @@
 - [Usage](Usage)
 - [FAQ](FAQ)
 - [Component Specifications](Components)
+- [Standalone Devices](Standalone-Devices)
 - [History](History)
 
 ## Development
