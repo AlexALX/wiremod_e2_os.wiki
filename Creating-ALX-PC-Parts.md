@@ -1,7 +1,9 @@
 # Creating ALX PC Parts
 This page explains how to create and connect the main ALX PC components, including the BIOS, CPU, GPU, HDD Controller, and HDD.
-<br>The examples cover the general connection principles used by ALX PC parts, including **Plugs, sockets, board connections, inputs, outputs, and configurable socket letters**.
-<br>Other ALX PC components generally follow the same principles. If a component is not documented separately, check its E2 source code for the `@inputs` and `@outputs` definitions.
+
+The examples cover the general connection principles used by ALX PC parts, including **Plugs, sockets, board connections, inputs, outputs, and configurable socket letters**.
+
+Other ALX PC components generally follow the same principles. If a component is not documented separately, check its E2 source code for the `@inputs` and `@outputs` definitions.
 
 ## Manual creation parts and PC from source code
 1. Copy folder alx_pc from expression2 to "Steam\steamapps\common\GarrysMod\garrysmod\data\expression2".
