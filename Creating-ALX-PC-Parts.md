@@ -57,11 +57,11 @@ Other ALX PC components generally follow the same principles. If a component is 
 
 > `PowerInd` and `HDDInd` output `1` or `0`. They can be connected to **Wire Indicators**, available under **Visuals → Indicators → Indicator**.
 
-### Automatic Board registration
+### Automatic Board Registration
 
 CPU, GPU, and HDD Controller chips automatically register themselves on **Plug input A** through the `Board:wirelink`. The chip writes its own entity ID to `Board["A"]` during initialization.
 
-**Plug input A is used by default and can be changed in the chip's code** if a different board input is required. Additional board connections can use the remaining inputs (**B–H**) as required.
+**Plug input A is used by default and can be changed in the chip's code** if a different input is required. Additional board connections can use the remaining inputs (**B–H**) as required.
 
 
 ### CPU
