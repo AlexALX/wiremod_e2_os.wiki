@@ -28,4 +28,4 @@ ALX OS uses the file extension to determine which application should open the fi
 Make sure `wire_expression2_unlimited` is enabled, or use the recommended Expression2 tick and soft quota settings from the [Installation](Installation#recommended-settings) page.
 
 ## Why does the MIDI player play songs incorrectly or with glitches?
-Check the [Recommended Settings](Installation#recommended-settings) and make sure the MIDI player settings are configured correctly.
+Check the [Recommended Settings](Installation#midi-player) and make sure the MIDI player settings are configured correctly.
