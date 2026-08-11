@@ -1,33 +1,33 @@
 # Standalone Devices
 ALX PC includes several devices that can be used independently from a complete ALX PC.
-These devices work at a **low level** and parse files directly in **Expression2** without relying on external libraries or modules. 
-They are included in the `alx_pc/standalone` folder inside `Advanced Duplicator 2`.
+<br>These devices work at a **low level** and parse files directly in **Expression2** without relying on external libraries or modules. 
+<br>They are included in the `alx_pc/standalone` folder inside `Advanced Duplicator 2`.
 
 ## MIDI Player
 A standalone E2-based MIDI player for playing MIDI files through Wiremod sound. 
-It supports MIDI Type 0 and Type 1 files and can use different sound modes.
-See the [MIDI Player documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/midi_player.txt) in the source code.
+<br>It supports MIDI Type 0 and Type 1 files and can use different sound modes.
+<br>See the [MIDI Player documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/midi_player.txt) in the source code.
 
 ## BMP Reader
 A standalone E2-based BMP image reader for displaying BMP files on a Digital Screen. 
-It supports multiple BMP formats, RLE compression, image scaling, and multithreaded rendering.
-See the [BMP Reader documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/bmp_reader_main.txt) in the source code.
+<br>It supports multiple BMP formats, RLE compression, image scaling, and multithreaded rendering.
+<br>See the [BMP Reader documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/bmp_reader_main.txt) in the source code.
 
 ### Starfall Edition
 A Starfall version of the BMP Reader is also available.
-See the [Starfall BMP Reader documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/starfall/alx_pc/bmp_reader.txt) in the source code.
+<br>See the [Starfall BMP Reader documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/starfall/alx_pc/bmp_reader.txt) in the source code.
 
 ## JPG Reader
 A standalone E2-based JPG image reader for displaying JPG files on a Digital Screen. 
-It supports Baseline and Progressive JPG images, multiple YUV formats, and progressive preview modes.
-See the [JPG Reader documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/jpg_reader.txt) in the source code.
+<br>It supports Baseline and Progressive JPG images, multiple YUV formats, and progressive preview modes.
+<br>See the [JPG Reader documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/jpg_reader.txt) in the source code.
 
 ## GIF Reader
 A standalone E2-based GIF image reader for displaying GIF files on a Digital Screen. 
-It supports animated GIFs, interlaced images, looping, disposal modes, and several animation modes.
-See the [GIF Reader documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/gif_reader.txt) in the source code.
+<br>It supports animated GIFs, interlaced images, looping, disposal modes, and several animation modes.
+<br>See the [GIF Reader documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/gif_reader.txt) in the source code.
 
 ## PNG Reader
 A standalone E2-based PNG image reader for displaying PNG files on a Digital Screen. 
-It supports baseline and Adam7 interlaced PNGs, different color types, and color depths from 1 to 32 bits.
-See the [PNG Reader documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/png_reader.txt) in the source code.
+<br>It supports baseline and Adam7 interlaced PNGs, different color types, and color depths from 1 to 32 bits.
+<br>See the [PNG Reader documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/png_reader.txt) in the source code.
