@@ -32,7 +32,7 @@ This page contains basic ALX OS controls, usage information, and limitations.
 
 ALX OS currently supports reading the following file formats:
 
-* **JPEG** — Baseline, Progressive, and 12-bit JPEG
+* **JPG** — Baseline, Progressive, and 12-bit JPEG
 * **PNG** — PNG images with Deflate compression and Adam7 interlacing
 * **GIF** — GIF images, including animated GIFs
 * **BMP** — BMP images, including RLE4/RLE8 compression
