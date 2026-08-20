@@ -40,7 +40,7 @@ ALX OS currently supports reading the following file formats:
 * **TXT** — plain text files
 * **INI** — text-based configuration files
 * **E2E** — Expression 2 executable files containing the name of a function to execute
-* **E2S** — Expression 2 script files containing the name of a function to load
+* **E2S** — Expression 2 source files containing the name of an E2 function to display as source code
 * **GMS** — text file containing the path of a sound file from the game
 * **MID** — MIDI music files supported by the MIDI player
 
