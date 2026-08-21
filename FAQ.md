@@ -2,7 +2,6 @@
 
 ## Known Issues
 - E2 chips may sometimes crash due to tick quota or an unknown function call.
-- **Wire EEPROM may cause data loss after respawn. This is a Wiremod bug. Do not use it for now.**
 
 ## My PC does not boot and I hear beeps. What should I do?
 Check the [BIOS Beep Codes](Usage#bios-beep-codes) section to identify the problem.
