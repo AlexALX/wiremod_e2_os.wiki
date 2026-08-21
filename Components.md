@@ -29,7 +29,7 @@ See the [ZGPU Screen Renderer](https://github.com/AlexALX/wiremod_e2_os/blob/mas
 ### Wire EEPROM HDD
 - Bytes per sector: 4 (32-bit)
 - Maximum bank size: 1 MB
-- Maximum bank count: 4 (strict multiplayer limit)
+- Maximum bank count: 4 (strict multiplayer limit)<br>
 **Limitation:** Only ONE EEPROM HDD can be spawned per player!<br>
 Each HDD Bank uses a unique DriveID (maximum of 4 allowed in multiplayer).
 
