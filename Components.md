@@ -32,7 +32,7 @@ See the [ZGPU Screen Renderer](https://github.com/AlexALX/wiremod_e2_os/blob/mas
 - Maximum bank count: 4 (strict multiplayer limit)
 
 <details>
-<summary><b>EEPROM Limitations, Warnings, Difference between regular DHDD</b></summary>
+<summary><h4>EEPROM Limitations, Warnings, Difference between regular DHDD</h4></summary>
 
 **Limitation:** Only ONE EEPROM HDD can be spawned per player!<br>
 Each HDD Bank uses a unique DriveID (maximum of 4 allowed in multiplayer).
