@@ -30,10 +30,6 @@ See the [ZGPU Screen Renderer](https://github.com/AlexALX/wiremod_e2_os/blob/mas
 - Bytes per sector: 4 (32-bit)
 - Maximum bank size: 1 MB
 - Maximum bank count: 4 (strict multiplayer limit)
-
-<details>
-<summary><h4>EEPROM Limitations, Warnings, Difference between regular DHDD</h4></summary>
-
 **Limitation:** Only ONE EEPROM HDD can be spawned per player!<br>
 Each HDD Bank uses a unique DriveID (maximum of 4 allowed in multiplayer).
 
@@ -47,8 +43,6 @@ EEPROM writes data directly to the server, which is slow (~34 minutes to write 1
 If the server crashes during this process, data corruption will occur. 
 To ensure data is safely written, remove the entire EEPROM HDD and respawn it. 
 This forces a data flush to the server disk.
-
-</details>
 
 ### HDD Controller
 - Maximum connected HDDs on PCI-E bus: 4 (can be extended by modifying the code)
