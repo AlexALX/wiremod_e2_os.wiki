@@ -32,21 +32,21 @@ See the [ZGPU Screen Renderer](https://github.com/AlexALX/wiremod_e2_os/blob/mas
 - Maximum bank count: 4 (strict multiplayer limit)
 
 <details>
-<summary><b>EEPROM Limitations, Warnings & Differences</b></summary>
+<summary><b>EEPROM Limitations, Warnings, Difference between regular DHDD</b></summary>
 
-**Limitation:** Only ONE EEPROM HDD can be spawned per player!
+**Limitation:** Only ONE EEPROM HDD can be spawned per player!<br>
 Each HDD Bank uses a unique DriveID (maximum of 4 allowed in multiplayer).
+
+#### Difference between regular DHDD and EEPROM HDD:
+- EEPROM stores data on the server inside `garrysmod\data\wireflash`.
+- EEPROM data is persistent on the SERVER and remains intact even after a respawn.
+- DHDDs are dupable (can be saved and pasted with Advanced Duplicator 2).
 
 #### Warning!
 EEPROM writes data directly to the server, which is slow (~34 minutes to write 1 MB). 
 If the server crashes during this process, data corruption will occur. 
 To ensure data is safely written, remove the entire EEPROM HDD and respawn it. 
 This forces a data flush to the server disk.
-
-#### Difference between regular DHDD and EEPROM HDD:
-- EEPROM stores data on the server inside `garrysmod\data\wireflash`.
-- EEPROM data is persistent on the SERVER and remains intact even after a respawn.
-- DHDDs are dupable (can be saved and pasted with Advanced Duplicator 2).
 
 </details>
 
