@@ -27,21 +27,3 @@ This page contains basic ALX OS controls, usage information, and limitations.
 * 3 long - no EGP connected
 * 1 very long - Null Byte error
 * 2 short - bad sound card
-
-## Supported File Formats
-
-ALX OS currently supports reading the following file formats:
-
-* **JPG** — Baseline, Progressive, and 12-bit JPEG
-* **PNG** — PNG images with Deflate compression and Adam7 interlacing
-* **GIF** — GIF images, including animated GIFs
-* **BMP** — BMP images, including RLE4/RLE8 compression
-* **ZIP** — ZIP archives using Deflate compression
-* **TXT** — plain text files
-* **INI** — text-based configuration files
-* **E2E** — Expression 2 executable files containing the name of a function to execute
-* **E2S** — Expression 2 source files containing the name of an E2 function to display as source code
-* **GMS** — text file containing the path of a sound file from the game
-* **MID** — MIDI music files supported by the MIDI player
-
-Support is focused on reading, decoding, parsing, and processing files directly within ALX OS. Not all variants or compression methods of a given format are supported.

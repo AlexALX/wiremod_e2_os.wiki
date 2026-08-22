@@ -4,6 +4,7 @@
 - [Installation](Installation)
 - [Assembling ALX PC](Assembling-ALX-PC)
 - [Usage](Usage)
+- [Supported Files](Supported-Files)
 - [FAQ](FAQ)
 - [Component Specifications](Components)
 - [Standalone Devices](Standalone-Devices)
