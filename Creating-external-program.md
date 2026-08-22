@@ -23,21 +23,23 @@ If this extension is disabled, the Remote Executor board will not function.
 ALX OS supports two ways to execute external code through the Remote Executor. The choice depends on whether the code is hosted locally on your real PC or inside the ALX PC HDD.
 
 ### 1. Remote Source Format (.e2r)
-* How it works: ALX OS reads the file containing a full Expression2 source code and executes it via Remote Executor using remoteupload.
-* Deployment Steps:
-  1. Copy your E2 script from `garrysmod/data/expression2/` (e.g. `alx_pc/gpu/remote/testprog.txt`) into your local folder `garrysmod/data/e2files/`.
-  2. Inside ALX OS, create a file named `testprog.e2r`.
-  3. Set its content to point to your local file: `file://testprog.txt`.
-  4. Run the .e2r file.
+How it works: ALX OS reads the file containing a full Expression2 source code and executes it via Remote Executor using remoteupload.
+
+Deployment Steps:
+1. Copy your E2 script from `garrysmod/data/expression2/` (e.g. `alx_pc/gpu/remote/testprog.txt`) into your local folder `garrysmod/data/e2files/`.
+2. Inside ALX OS, create a file named `testprog.e2r`.
+3. Set its content to point to your local file: `file://testprog.txt`.
+4. Run the .e2r file.
 
 > Note: Any #include must exist locally on your real machine, or it will not work! This is better to not use includes here at all if you want a fully isolated program.
 
 ### 2. Path-based Execution Format (.e2p)
-* How it works: The file contains a direct string path pointing to an E2 file already located inside `garrysmod/data/expression2/` directory. The Remote Executor runs it directly from your machine.
-* Deployment Steps:
-  1. Inside ALX OS, create a file named `testprog.e2p`.
-  2. Set its content relative to `garrysmod/data/expression2/`, e.g. `alx_pc/remote/testprog.txt`.
-  3. Run the .e2p file.
+How it works: The file contains a direct string path pointing to an E2 file already located inside `garrysmod/data/expression2/` directory. The Remote Executor runs it directly from your machine.
+
+Deployment Steps:
+1. Inside ALX OS, create a file named `testprog.e2p`.
+2. Set its content relative to `garrysmod/data/expression2/`, e.g. `alx_pc/remote/testprog.txt`.
+3. Run the .e2p file.
 
 > Critical Note: For .e2p execution, you must add #include "alx_pc/remote/e2p_include" in your code. Without this, the remote executor board will break!
 
