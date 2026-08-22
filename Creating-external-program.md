@@ -38,7 +38,7 @@ ALX OS supports two ways to execute external code through the Remote Executor. T
 
 * **Deployment Steps:**
 1. Inside ALX OS, create a file named `testprog.e2p`.
-2. Set its content as `alx_pc/remote/testprog.txt` (relative to `garrysmod/data/expression2/`).
+2. Set its content as `alx_pc/remote/testprog_e2p.txt` (relative to `garrysmod/data/expression2/`).
 3. Run the `.e2p` file.
 
 > **Critical Note:** For `.e2p` execution, you must add `#include "alx_pc/remote/e2p_include"` in your code. Without this, the Remote Executor board will break! Also, any include must exist locally on the machine.
