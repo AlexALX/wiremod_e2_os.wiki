@@ -43,7 +43,7 @@ ALX OS supports two ways to execute external code through the Remote Executor. T
 
 ## Reference Template
 
-You can check the example code inside the [testprog.txt](https://github.com) and [testprog_e2p.txt](https://github.com) files.
+You can check the example code inside the [testprog.txt](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/remote/testprog.txt) and [testprog_e2p.txt](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/remote/testprog_e2p.txt) files.
 
 ## Program Lifecycles Compared
 
