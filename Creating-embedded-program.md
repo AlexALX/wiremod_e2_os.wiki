@@ -1,4 +1,4 @@
-# Creating Own Program
+# Creating own embedded Program
 
 This page explains how to create a custom program for ALX Wiremod E2 OS using the current program architecture.
 

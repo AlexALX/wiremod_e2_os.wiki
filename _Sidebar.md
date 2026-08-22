@@ -13,4 +13,5 @@
 ## Development
 
 - [Creating ALX PC Parts](Creating-ALX-PC-Parts)
-- [Creating own program](Creating-own-program)
+- [Creating Embedded Program](Creating-embedded-program)
+- [Creating External Program](Creating-external-program)
