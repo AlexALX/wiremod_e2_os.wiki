@@ -3,10 +3,11 @@
 ALX OS supports reading, decoding, parsing, and processing various file formats directly within the operating system. The supported formats are categorized below:
 
 ### Executables & Expression 2 (E2)
-* **E2E** — Executable files containing the name of a function to execute in Expression2 (embedded in the chip).
-* **E2S** — Source files containing the name of an Expression2 function to display as source code (does not execute).
-* **E2R** — Files containing the full Expression2 source code to be executed on a Remote Executor board via the `remoteupload` E2 extension.
-* **E2P** — Files containing a string path to a file inside the `garrysmod/data/expression2/` directory to be executed on a Remote Executor.
+* **E2E** — Embedded executable referencing a specific Expression2 function name to run directly on the core chip.
+* **E2S** — Source viewer file referencing an Expression2 function name solely to display its code without execution.
+* **E2R** — Raw source script storing the full Expression2 code to be executed on a Remote Executor board via the `remoteupload` extension.
+* **E2P** — Path shortcut storing a direct string path to a file inside the `garrysmod/data/expression2/` directory for Remote Executor execution.
+* **E2Z** — Executable archive bundling the full Expression2 code along with all required include-dependencies and custom static assets for isolated Remote Executor execution.
 
 ### Images
 * **JPG** — Baseline, Progressive, and 12-bit JPEG images.
