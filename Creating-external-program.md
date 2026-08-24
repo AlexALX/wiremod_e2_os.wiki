@@ -57,7 +57,7 @@ ALX OS supports three ways to execute external code through the Remote Executor.
 1. Create a work folder on your real PC: `garrysmod/data/e2files/testprog_e2z/`.
 2. Inside it, create an internal folder named `e2files`.
 3. Save your main execution script (e.g. [testprog_e2z.txt](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/remote/testprog_e2z.txt)) inside `testprog_e2z/e2files/` strictly under the name `_main_.txt` (resulting in `testprog_e2z/e2files/_main_.txt`).
-4. Copy the file [e2p_include.txt](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/remote/e2p_include.txt) into the folder `testprog_e2z/e2files/alx_pc/remote/` (you will need to create `alx_pc` and `alx_pc/remote` subfolders).
+4. Copy the file [includes/example_e2z.txt](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/remote/includes/example_e2z.txt) into the folder `testprog_e2z/e2files/alx_pc/remote/includes` (you will need to create `alx_pc`, `alx_pc/remote` and `alx_pc/remote/includes` subfolders).
 5. Create any static asset files (optional), such as `testfile.txt` with your custom content, directly in the root of your work folder (`testprog_e2z/`).
 6. Compress all files and folders from inside `testprog_e2z/` into a single ZIP archive.
     * **Crucial:** The root of the zip archive must immediately contain your asset files (like `testfile.txt`) and the `e2files` folder. If you see the parent folder `testprog_e2z` inside the root of your ZIP archive, you did it wrong!
@@ -66,6 +66,7 @@ ALX OS supports three ways to execute external code through the Remote Executor.
 9. Ensure a Remote Executor board is installed in a PCI slot, then run the `.e2z` file.
 
 > **Critical Note:** Just like `.e2p`, you **must** add `#include "alx_pc/remote/e2p_include"` in your `_main_.txt` code. Assets are passed safely via the `remote` event payload.
+> In `.e2z` you don't have to add `e2p_include.txt` into the archive, as it is loaded automatically by the Remote Executor.
 
 > **Reference Template:** There is an example e2z file on GitHub: [example_e2z.zip](https://github.com/AlexALX/wiremod_e2_os/tree/master/examples/example_e2z.zip).
 > You can check its structure and copy it to `garrysmod/data/e2files/`. 
