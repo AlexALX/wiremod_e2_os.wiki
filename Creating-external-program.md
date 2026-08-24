@@ -68,8 +68,8 @@ ALX OS supports three ways to execute external code through the Remote Executor.
 > **Critical Note:** Just like `.e2p`, you **must** add `#include "alx_pc/remote/e2p_include"` in your `_main_.txt` code. Assets are passed safely via the `remote` event payload.
 > In `.e2z` you don't have to add `e2p_include.txt` into the archive, as it is loaded automatically by the Remote Executor.
 
-> **Reference Template:** There is an example e2z file on GitHub: [example_e2z.zip](https://github.com/AlexALX/wiremod_e2_os/tree/master/examples/example_e2z.zip).
-> You can check its structure and copy it to `garrysmod/data/e2files/`. 
+> **Reference Template:** There is an example e2z file on GitHub: [example_e2z.zip](https://github.com/AlexALX/wiremod_e2_os/tree/master/examples/example_e2z.zip).<br>
+> You can check its structure and copy it to `garrysmod/data/e2files/`.<br>
 > Then rename it to `example_e2z.zip.txt` and use as `file://example_e2z.zip.txt` when creating a file in ALX OS, or load it via HTTP using: `https://raw.githubusercontent.com/AlexALX/wiremod_e2_os/refs/heads/master/examples/example_e2z.zip`.
 
 ---
