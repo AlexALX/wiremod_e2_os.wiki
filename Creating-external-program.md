@@ -79,7 +79,7 @@ ALX OS supports three ways to execute external code through the Remote Executor.
 You can check the example code and archive structures inside the repository:
 * [testprog.txt (Raw .e2r Template)](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/remote/testprog.txt)
 * [testprog_e2p.txt (.e2p Source Script)](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/remote/testprog_e2p.txt)
-* [testprog_e2z.txt (.e2z Main Script)](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/remote/testprog_e2z.txt)
+* [testprog_e2z.txt (.e2z Main Script)](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/remote/testprog_e2z.txt) and [includes/example_e2z.txt](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/remote/includes/example_e2z.txt)
 * [example_e2z.zip (.e2z Archive Template)](https://github.com/AlexALX/wiremod_e2_os/tree/master/examples/example_e2z.zip)
 
 ## Program Lifecycles Compared
