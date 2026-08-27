@@ -5,14 +5,14 @@
 ## Screens
 
 ### EGP Screen
-A screen based on Wiremod EGP that displays graphics rendered directly by Expression2.
+A screen based on **Wiremod EGP** that displays graphics rendered directly by Expression 2.
 
 ### Digital Screen
-Supports displaying images up to 512×512 pixels. Images larger than 512×512 are automatically resized to fit the screen.<br>
-Also supports console boot mode and draw on it via console program.
+Supports displaying images up to **512×512 pixels**. Images larger than 512×512 are automatically resized to fit the screen.
+<br>It also supports **console boot mode** and drawing via a console program.
 
 ### Console Screen
-Supports console boot mode and draw via console program. Grid are small - 30 chars x 17 lines, so texts are cut off.
+Supports **console boot mode** and drawing via a console program. The grid is small (30 characters × 17 lines), so longer texts are cut off.
 
 ### Quad Digital Screen
 A screen device that uses four Digital Screens to display images up to 1024×1024 pixels.
