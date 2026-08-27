@@ -84,12 +84,11 @@ CPU, GPU, and HDD Controller chips automatically register themselves on **Plug i
 4. Use the following information to connect the GPU inputs and output:
 
 #### Inputs
-| Input           | Type       | Connection                                          | ALX PC Default |
-| --------------- | ---------- | --------------------------------------------------- | -------------- |
-| `Board`         | `wirelink` | The **Plug** entity used as the GPU board           | —              |
-| `InA`           | `number`   | The selected letter input of the GPU Plug (`A`–`H`) | `A`            |
-| `ScreenSockG_0` | `number`   | Letter of the first screen socket (`A`–`H`)         | `G`            |
-| `ScreenSockG_1` | `number`   | Letter of the second screen socket (`A`–`H`)        | `G`            |
+| Input               | Type       | Connection                                          | ALX PC Default |
+| ------------------- | ---------- | --------------------------------------------------- | -------------- |
+| `Board`             | `wirelink` | The **Plug** entity used as the GPU board           | —              |
+| `InA`               | `number`   | The selected letter input of the GPU Plug (`A`–`H`) | `A`            |
+| `ScreenSockG_[0-2]` | `number`   | Letter of the first screen socket (`A`–`H`)         | `G`            |
 
 | Output  | Type     | Connection                                                  | ALX PC Default |
 | ------- | -------- | ----------------------------------------------------------- | -------------- |
