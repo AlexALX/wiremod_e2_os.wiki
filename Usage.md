@@ -24,6 +24,6 @@ This page contains basic ALX OS controls, usage information, and limitations.
 * 1 long, 3 short - GPU error
 * 1 long, 2 short - GPU EGP limits error
 * 2 long - Keyboard error
-* 3 long - no EGP connected
+* 3 long - no Screen connected
 * 1 very long - Null Byte error
 * 2 short - bad sound card
