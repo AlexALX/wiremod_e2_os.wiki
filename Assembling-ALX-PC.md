@@ -63,9 +63,9 @@ There are two recommended configurations:
 3. Spawn a `sata` cable and connect the `HDD Controller` to the HDD.
 
 ### Full PC
-* Spawn `frontpanel buttons` cable.
+* Spawn a `frontpanel buttons` cable.
 * Connect the `frontpanel buttons` cable between the motherboard and case front panel (red sockets).
-* Connect another `sata` cable between the `HDD Controller` and the case front-panel SATA port.
+* Spawn another `sata` cable and connect the `HDD Controller` to the case front-panel SATA port.
 * If a USB controller is installed, connect the `frontpanel usb` cable between the controller and case front panel (blue socket on the USB controller).
 
 ### Minimum PC
