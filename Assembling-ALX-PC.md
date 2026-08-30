@@ -82,7 +82,7 @@ There are two recommended configurations:
 
 ## Booting and Installing OS
 
-1. Switch to the `devices/cd drives` folder and spawn a `BDXL-RE drive` or `Mini-BD-ROM drive`.
+1. Switch to the `devices/cd drives` folder and spawn any CD drive.
 2. Connect the CD drive to the front-panel eSATA port or directly to the `HDD controller`.
 3. Switch to the `discs` folder and spawn the `alxos_setup` disc.
 4. Start the PC and enter the BIOS by pressing `DEL` during boot.

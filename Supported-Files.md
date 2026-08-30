@@ -10,8 +10,8 @@ ALX OS supports reading, decoding, parsing, and processing various file formats 
 
 ### Audio
 * **GMS** — Text files containing the path of a sound file to be played (relative to `garrysmod/sound/`).
-> **File structure example:** "0.2|buttons/button10.wav|0"<br>
-> 0.2 - duration<br>
+> **File structure example:** "GMS|buttons/button10.wav|0"<br>
+> GMS - required signature<br>
 > buttons/button10.wav - path relative to `garrysmod/sound/`<br>
 > 0 or 1 - loop mode (optional)
 
