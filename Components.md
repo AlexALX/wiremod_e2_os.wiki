@@ -11,11 +11,14 @@ A screen based on **Wiremod EGP** that displays graphics rendered directly by Ex
 Supports displaying images up to **512×512 pixels**. Images larger than 512×512 are automatically resized to fit the screen.
 <br>It also supports **console boot mode** and drawing via a console program.
 
+### Quad Digital Screen
+A screen device that uses four Digital Screens to display images up to 1024×1024 pixels.
+
 ### Console Screen
 Supports **console boot mode** and drawing via a console program. The grid is small (30 characters × 17 lines), so longer texts are cut off.
 
-### Quad Digital Screen
-A screen device that uses four Digital Screens to display images up to 1024×1024 pixels.
+### Quad Console Screen
+A screen device that uses four Console Screens to display texts up to 60 x 35 lines.
 
 ### ZGPU Screen Renderer
 A beta image renderer for Wiremod ZGPU.
