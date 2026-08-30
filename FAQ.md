@@ -28,3 +28,6 @@ Make sure `wire_expression2_unlimited` is enabled, or use the recommended Expres
 
 ## Why does the MIDI player play songs incorrectly or with glitches?
 Check the [Recommended Settings](Installation#midi-player) and make sure the MIDI player settings are configured correctly.
+
+## What is the `.GMS` file format?
+You can find the format specification [here](https://github.com/AlexALX/wiremod_e2_os/wiki/Supported-Files#audio).
