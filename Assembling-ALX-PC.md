@@ -70,8 +70,9 @@ There are two recommended configurations:
 
 ### Minimum PC
 * Spawn two Wire buttons **without the Toggle** option enabled.
-* Connect the `G` input on the motherboard red socket near the BIOS (right-bottom side of the board) to one button for Power.
-* Connect the `H` input to the second button for Reset.
+* Remove the red front-panel socket near the BIOS chip on the motherboard (right-bottom side of the board).
+* Connect the `Power` input on the motherboard BIOS chip to one button for Power.
+* Connect the `Reset` input on the motherboard BIOS chip to the second button for Reset.
 
 ## Keyboard and Sound
 * If a sound card is installed, spawn a `Speaker` (`parts` folder) and connect it to the sound card.
