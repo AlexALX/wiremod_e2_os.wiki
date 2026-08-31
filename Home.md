@@ -8,6 +8,7 @@ For a general overview of the project, its features and supported devices, see t
 
 - [Installation](Installation) - how to install ALX PC and recommended Wiremod settings.
 - [Assembling ALX PC](Assembling-ALX-PC) - how to assemble an ALX PC from individual components and install the OS.
+- [Recommended Settings](Recommended-Settings) – optimal server or singleplayer settings for running ALX PC.
 - [Usage](Usage) - keyboard controls, BIOS beep codes, and system limitations.
 - [FAQ](FAQ) - common questions and known issues.
 - [Component Specifications](Components) - technical specifications of ALX PC components and file systems.
