@@ -1,6 +1,6 @@
 # Recommended Settings
 
-The following settings are recommended for running ALX PC. These values can be increased if needed.
+The following settings are recommended for running ALX PC. These values can be increased if needed.<br>
 These settings are not required for installation, but can improve performance or enable additional features.
 
 ### Entity limits in multiplayer
