@@ -30,10 +30,16 @@ Or, alternatively, use higher quota limits:
 Enable HTTP to load files from the web:
 * `wire_expression2_extension_enable http`
 
+Enable Remote Upload to allow running ALX OS executables (e2r, e2p, e2z) on the Remote Executor:
+* `wire_expression2_extension_enable remoteupload`
+
 The following extensions are also recommended if they are not already enabled:
-* `wire_expression2_extension_enable propcore` - better CD drive handlers
-* `wire_expression2_extension_enable file` - load files from `garrysmod/data/e2files`
-* `wire_expression2_extension_enable sound` - ability to play sounds
+* `wire_expression2_extension_enable propcore` – better CD drive handlers
+* `wire_expression2_extension_enable file` – load files from `garrysmod/data/e2files`
+* `wire_expression2_extension_enable sound` – ability to play sounds
+
+### Additional useful convars
+* `wire_expression2_file_max_size 5000` – change the max file size to 5MB that you can open using file commands (standalone readers, file upload to HDD).
 
 ### MIDI Player
 If you want to use the MIDI player, the following settings are recommended for better playback:
