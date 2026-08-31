@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Assembling ALX PC](Assembling-ALX-PC)
+- [Recommended Settings](Recommended-Settings)
 - [Usage](Usage)
 - [Supported Files](Supported-Files)
 - [FAQ](FAQ)
