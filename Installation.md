@@ -30,7 +30,7 @@ Or, alternatively, use higher quota limits:
 Enable HTTP to load files from the web:
 * `wire_expression2_extension_enable http`
 
-Enable Remote Upload to allow running ALX OS executables (e2r, e2p, e2z) on the Remote Executor:
+Enable Remote Upload to allow running ALX OS E2 executables (e2r, e2p, e2z) on the Remote Executor:
 * `wire_expression2_extension_enable remoteupload`
 
 The following extensions are also recommended if they are not already enabled:
