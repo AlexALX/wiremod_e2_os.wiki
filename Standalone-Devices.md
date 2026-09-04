@@ -6,7 +6,7 @@ ALX PC includes several devices that can be used independently from a complete A
 ## CHIP-8 Emulator
 A standalone E2-based interpreter for running retro games directly on a Digital Screen.
 <br>It supports CHIP-8, Super-CHIP, and XO-CHIP specifications with multi-plane color graphics and audio pitch shifting.
-<br>See the [CHIP-8 Emulator documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/chip8_emu.txt) or in the source code.
+<br>See the [CHIP-8 Emulator documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/chip8_emu.txt) in the source code.
 
 ## BMP Reader
 A standalone E2-based BMP image reader for displaying BMP files on a Digital Screen. 
