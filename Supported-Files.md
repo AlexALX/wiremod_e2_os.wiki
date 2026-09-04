@@ -2,6 +2,10 @@
 
 ALX OS supports reading, decoding, parsing, and processing various file formats directly within the operating system. The supported formats are categorized below:
 
+### CHIP-8 Emulator
+* **CH8** — Emulates CHIP-8, Super-CHIP, and XO-CHIP ROMs with 4-color multi-plane graphics and dynamic sound pitch.
+<br>More Details [Here](CHIP-8-Emulator.md).
+
 ### Images
 * **JPG** — Baseline, Progressive, and 12-bit JPEG images.
 * **PNG** — PNG images with Deflate compression and Adam7 interlacing.
