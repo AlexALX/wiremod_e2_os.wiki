@@ -4,7 +4,7 @@ ALX OS supports reading, decoding, parsing, and processing various file formats 
 
 ### CHIP-8 Emulator
 * **CH8** — Emulates CHIP-8, Super-CHIP, and XO-CHIP ROMs with 4-color multi-plane graphics and dynamic sound pitch.
-<br>More Details [Here](CHIP-8-Emulator.md).
+<br>More Details in [Source Code](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/chip8_emu.txt).
 
 ### Images
 * **JPG** — Baseline, Progressive, and 12-bit JPEG images.

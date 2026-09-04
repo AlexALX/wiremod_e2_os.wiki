@@ -3,10 +3,10 @@ ALX PC includes several devices that can be used independently from a complete A
 <br>These devices work at a **low level** and parse files directly in **Expression2** without relying on external libraries or modules. 
 <br>They are included in the `alx_pc/standalone` folder inside `Advanced Duplicator 2`.
 
-## MIDI Player
-A standalone E2-based MIDI player for playing MIDI files through Wiremod sound. 
-<br>It supports MIDI Type 0 and Type 1 files and can use different sound modes.
-<br>See the [MIDI Player documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/midi_player.txt) in the source code.
+## CHIP-8 Emulator
+A standalone E2-based interpreter for running retro games directly on a Digital Screen.
+<br>It supports CHIP-8, Super-CHIP, and XO-CHIP specifications with multi-plane color graphics and audio pitch shifting.
+<br>See the [CHIP-8 Emulator documentation](https://github.com/AlexALX/wiremod_e2_os/blob/master/expression2/alx_pc/standalone/chip8_emu.txt) or in the source code.
 
 ## BMP Reader
 A standalone E2-based BMP image reader for displaying BMP files on a Digital Screen. 
