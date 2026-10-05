@@ -6,6 +6,8 @@ There are two recommended configurations:
 * **Full PC** - complete configuration. Requires at least 50 Wire plugs/sockets.
 * **Minimum PC** - reduced configuration for multiplayer servers with lower Wire limits.
 
+Check out the **Automatic Assembler** available in the Workshop addon: Go to **Entities** -> **ALX E2 Wiremod PC**.
+
 ## Getting Started
 1. Get the Advanced Duplicator 2 tool.
 2. Open the `alx_pc_readonly` (Workshop) or `alx_pc` folder inside the Advanced Duplicator 2 folder.
